@@ -1,0 +1,44 @@
+PocketCampus v4 — Firebase setup (one time, free, no card)
+===========================================================
+
+ALREADY RUNNING v3? You only need the GOOGLE SIGN-IN section
+below, plus the copy steps in README.md.
+
+NEW SETUP
+---------
+1. https://console.firebase.google.com -> Create project ->
+   name it PocketCampus (Google Analytics OFF is fine).
+2. Add Android app, package name exactly:
+       com.ahmad.pocket_campus
+   Download google-services.json and put it at:
+       D:\pocket_campus\android\app\google-services.json
+3. Authentication -> Get started -> Sign-in method ->
+   enable "Email/Password" -> Save.
+4. Firestore Database -> Create database -> location asia-south1
+   -> production mode -> Create.
+   Then Rules tab: paste the firestore.rules file from this zip
+   and click Publish.
+
+GOOGLE SIGN-IN (new in v4 — required, or the Google button fails)
+------------------------------------------------------------------
+1. Firebase Console -> Authentication -> Sign-in method ->
+   Add new provider -> Google -> turn ON, choose a support
+   email -> Save.
+2. Get your SHA-1 fingerprint: in Android Studio's bottom
+   Terminal run:
+       cd android
+       .\gradlew signingReport
+   Copy the SHA1 value from the "Variant: debug" block.
+3. Firebase Console -> gear icon -> Project settings ->
+   Your apps -> Android app (com.ahmad.pocket_campus) ->
+   Add fingerprint -> paste the SHA-1 -> Save.
+4. Download google-services.json AGAIN from Project settings
+   and replace D:\pocket_campus\android\app\google-services.json
+   with the new file.
+
+Before publishing to the Play Store, repeat steps 2-4 with the
+RELEASE signing key SHA-1 (and Play App Signing SHA-1), or
+Google Sign-In will fail in the store build.
+
+Then follow README.md: copy lib + pubspec.yaml + android_res,
+flutter pub get, Run on your phone.
