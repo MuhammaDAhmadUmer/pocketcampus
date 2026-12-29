@@ -3,38 +3,63 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PocketCampus — Money and study, sorted.</title>
-<meta name="description" content="PocketCampus is a student money and study planner: track expenses in rupees, save toward goals, plan study sessions and stay focused with a built-in Pomodoro timer.">
-<link rel="icon" type="image/png" href="assets/icon.png">
-<link rel="stylesheet" href="style.css">
+<title>PocketCampus — Split the kharcha. Money and study, sorted.</title>
+<meta name="description" content="PocketCampus splits group expenses in one tap: one friend pays, everyone sees their share and gets notified. Plus expense tracking in rupees, savings goals and a study planner — made for hostel life.">
+<link rel="icon" type="image/png" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="#top"><img src="assets/icon.png" alt="PocketCampus app icon" width="36" height="36"><span>PocketCampus</span></a>
+  <a class="brand" href="#top"><img src="assets/img/icon.png" alt="PocketCampus app icon" width="36" height="36"><span>PocketCampus</span></a>
   <nav class="nav-links">
-    <a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#stack">Built with</a><a href="#about">Developer</a>
+    <a href="#groups">Group Split</a><a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#stack">Built with</a><a href="#about">Developer</a>
   </nav>
-  <!-- TODO: replace # with your APK download link -->
-  <a class="btn btn-small" href="https://github.com/MuhammaDAhmadUmer/pocketcampus/releases/download/v2.1.0/app-release.apk" data-link="apk">Download APK</a>
+  <a class="btn btn-small" href="https://github.com/MuhammaDAhmadUmer/pocketcampus/releases/download/v3.0.0/app-release.apk">Download APK</a>
 </header>
 <main id="top">
   <section class="hero">
     <div class="hero-copy reveal">
-      <img class="hero-icon" src="assets/icon.png" alt="PocketCampus app icon" width="96" height="96">
-      <h1>PocketCampus</h1>
-      <p class="tagline">Money and study, sorted.</p>
-      <p class="hero-sub">The student planner that keeps your rupees and your revision in one place — track spending, save for what matters, plan your study week and focus with a built-in Pomodoro timer.</p>
+      <img class="hero-icon" src="assets/img/icon.png" alt="PocketCampus app icon" width="96" height="96">
+      <p class="hero-badge">New in v3.0.0 — notifications</p>
+      <h1>Split the kharcha in one tap.</h1>
+      <p class="tagline">PocketCampus — money and study, sorted.</p>
+      <p class="hero-sub">One friend pays for the group dinner, PocketCampus splits it instantly and every member sees exactly what they owe on their own phone — with a notification the moment a split is added or paid. Plus expense tracking, savings goals and a study planner for hostel life.</p>
       <div class="cta-row">
-        <!-- TODO: replace # with your APK download link -->
-        <a class="btn btn-primary" href="https://github.com/MuhammaDAhmadUmer/pocketcampus/releases/download/v2.1.0/app-release.apk" data-link="apk">Download APK</a>
-        <!-- TODO: replace # with your GitHub repository link -->
-        <a class="btn btn-ghost" href="https://github.com/MuhammaDAhmadUmer/pocketcampus" data-link="github">View on GitHub</a>
+        <a class="btn btn-primary" href="https://github.com/MuhammaDAhmadUmer/pocketcampus/releases/download/v3.0.0/app-release.apk">Download APK</a>
+        <a class="btn btn-ghost" href="#groups">See Group Split</a>
       </div>
-      <p class="hero-note">Free to use · Sign in with Google or email · Your data stays in sync across devices</p>
+      <p class="hero-note">Free to use · Sign in with Google or email · Made for students, especially hostel life</p>
     </div>
     <div class="hero-phone reveal">
       <div class="phone">
-        <img class="phone-screen" src="assets/screenshots/dashboard.png" alt="PocketCampus dashboard showing balance, monthly budget and recent transactions">
+        <img class="phone-screen" src="assets/img/screenshots/groups.png" alt="PocketCampus Groups screen splitting a Rs. 2,400 dinner among four hostel friends, Rs. 600 each">
+      </div>
+    </div>
+  </section>
+
+  <section id="groups" class="section section-alt">
+    <h2 class="reveal">Group Split — hostel kharcha, sorted</h2>
+    <p class="section-sub reveal">The group goes out, one friend pays for everyone, and then nobody remembers who owes what. PocketCampus fixes that — and now notifies everyone, too.</p>
+    <div class="steps">
+      <article class="step reveal"><span class="step-num">1</span><h3>One person pays</h3><p>Create a group for your hostel room, roommates or family and invite members with a short code. Whoever paid adds the expense — dinner, chai, cab, anything.</p></article>
+      <article class="step reveal"><span class="step-num">2</span><h3>Split in one tap</h3><p>The per-person amount is calculated as you type. One tap on <strong>Add &amp; split</strong> and it appears on every member's account: how much, for what, which day, and who paid.</p></article>
+      <article class="step reveal"><span class="step-num">3</span><h3>Everyone settles up</h3><p>Each member taps <strong>I paid</strong> when they hand over their share, the payer confirms <strong>Received</strong>, and the who-owes-whom balance stays clear for the whole group.</p></article>
+    </div>
+    <div class="screens-strip" style="margin-top:44px">
+      <figure class="reveal">
+        <div class="phone phone-small"><img class="phone-screen" src="assets/img/screenshots/groups.png" alt="PocketCampus Groups screen showing who has paid and who is still pending" loading="lazy"></div>
+        <figcaption>Rs. 2,400 dinner — Rs. 600 each, clear for everyone</figcaption>
+      </figure>
+      <figure class="reveal">
+        <div class="phone phone-small"><img class="phone-screen" src="assets/img/screenshots/notifications.png" alt="PocketCampus notifications list showing a new split, a payment received and a study reminder" loading="lazy"></div>
+        <figcaption>Notified the moment a split is added or paid</figcaption>
+      </figure>
+    </div>
+    <div class="notify-card reveal">
+      <span class="feature-icon">🔔</span>
+      <div>
+        <h3>Notifications, new in v3.0.0</h3>
+        <p>Pop-up alerts when a friend adds a split or pays their share, plus an in-app notifications list with unread markers and swipe-to-delete — so no hisaab update ever gets missed. Turn pop-ups on or off anytime.</p>
       </div>
     </div>
   </section>
@@ -43,36 +68,41 @@
     <h2 class="reveal">Everything a student needs, in one pocket</h2>
     <p class="section-sub reveal">No spreadsheets, no sticky notes — just a calm view of your money and your week.</p>
     <div class="features-grid">
+      <article class="feature feature-highlight reveal"><span class="feature-icon">👥</span><h3>Group Split for hostel life</h3><p>One person pays for everyone — add the expense once, split it in a single tap, and every member sees their share on their own phone. No more hisaab jhagra.</p></article>
+      <article class="feature reveal"><span class="feature-icon">🔔</span><h3>Notifications</h3><p>Pop-up alerts and an in-app list for new splits, payments and confirmations — with an on/off switch and swipe-to-delete.</p></article>
       <article class="feature reveal"><span class="feature-icon">🧾</span><h3>Expense tracking</h3><p>Log income and spending in rupees in seconds, organised by category — food, transport, study, and more. Edit or delete anything, anytime.</p></article>
       <article class="feature reveal"><span class="feature-icon">🎯</span><h3>Savings goals</h3><p>Set a goal — a new laptop, course fees, a trip home — and watch your progress bar fill as you add to it.</p></article>
       <article class="feature reveal"><span class="feature-icon">🗓️</span><h3>Study planner</h3><p>Plan assignments and revision sessions by subject and due date, and tick them off as you go.</p></article>
       <article class="feature reveal"><span class="feature-icon">🍅</span><h3>Pomodoro focus timer</h3><p>Study in focused 25-minute sprints with built-in breaks, right where your plan lives.</p></article>
       <article class="feature reveal"><span class="feature-icon">📊</span><h3>Insights</h3><p>See where your money actually goes with clear category breakdowns and monthly trends.</p></article>
       <article class="feature reveal"><span class="feature-icon">🔐</span><h3>Secure sign-in</h3><p>One tap with Google, or email and password. Your account and data are private to you.</p></article>
-      <article class="feature reveal"><span class="feature-icon">☁️</span><h3>Always in sync</h3><p>Add a transaction on your phone and it is saved instantly — sign in on another device and everything is right there.</p></article>
       <article class="feature reveal"><span class="feature-icon">🌙</span><h3>Light &amp; dark themes</h3><p>A clean, modern interface that is easy on the eyes in the library or at 2 a.m. before an exam.</p></article>
     </div>
   </section>
 
   <section id="screens" class="section section-alt">
     <h2 class="reveal">A look inside</h2>
-    <p class="section-sub reveal">Designed to be calm and clear — your balance, goals and study plan at a glance.</p>
+    <p class="section-sub reveal">Designed to be calm and clear — group splits, notifications, your balance and study plan at a glance.</p>
     <div class="screens-strip">
       <figure class="reveal">
-        <div class="phone phone-small"><img class="phone-screen" src="assets/screenshots/money.png" alt="PocketCampus money screen with transactions list" loading="lazy"></div>
+        <div class="phone phone-small"><img class="phone-screen" src="assets/img/screenshots/groups.png" alt="PocketCampus Groups screen with a dinner split and member payment status" loading="lazy"></div>
+        <figcaption>Split in one tap</figcaption>
+      </figure>
+      <figure class="reveal">
+        <div class="phone phone-small"><img class="phone-screen" src="assets/img/screenshots/notifications.png" alt="PocketCampus notifications list with unread split and payment updates" loading="lazy"></div>
+        <figcaption>Never miss a split</figcaption>
+      </figure>
+      <figure class="reveal">
+        <div class="phone phone-small"><img class="phone-screen" src="assets/img/screenshots/dashboard.png" alt="PocketCampus dashboard showing balance, monthly budget and recent activity" loading="lazy"></div>
+        <figcaption>Your day at a glance</figcaption>
+      </figure>
+      <figure class="reveal">
+        <div class="phone phone-small"><img class="phone-screen" src="assets/img/screenshots/money.png" alt="PocketCampus money screen with income and expense transactions" loading="lazy"></div>
         <figcaption>Every rupee, tracked</figcaption>
       </figure>
       <figure class="reveal">
-        <div class="phone phone-small"><img class="phone-screen" src="assets/screenshots/goals.png" alt="PocketCampus savings goals with progress bars" loading="lazy"></div>
-        <figcaption>Goals you can see growing</figcaption>
-      </figure>
-      <figure class="reveal">
-        <div class="phone phone-small"><img class="phone-screen" src="assets/screenshots/study.png" alt="PocketCampus study planner with focus timer" loading="lazy"></div>
+        <div class="phone phone-small"><img class="phone-screen" src="assets/img/screenshots/study.png" alt="PocketCampus study planner with focus timer and today's tasks" loading="lazy"></div>
         <figcaption>Plan, focus, done</figcaption>
-      </figure>
-      <figure class="reveal">
-        <div class="phone phone-small"><img class="phone-screen" src="assets/screenshots/analytics.png" alt="PocketCampus analytics with weekly spending chart" loading="lazy"></div>
-        <figcaption>Know where it goes</figcaption>
       </figure>
     </div>
   </section>
@@ -81,7 +111,7 @@
     <h2 class="reveal">How it works</h2>
     <div class="steps">
       <article class="step reveal"><span class="step-num">1</span><h3>Create your account</h3><p>Sign in with Google or email in under a minute, and set your monthly budget.</p></article>
-      <article class="step reveal"><span class="step-num">2</span><h3>Track as you spend</h3><p>Add income and expenses as they happen. Your balance and budget update instantly.</p></article>
+      <article class="step reveal"><span class="step-num">2</span><h3>Split and track</h3><p>Add group expenses and split them in one tap, and log your own income and spending as it happens.</p></article>
       <article class="step reveal"><span class="step-num">3</span><h3>Save and study</h3><p>Grow your savings goals, plan your study week, and focus with the Pomodoro timer.</p></article>
     </div>
   </section>
@@ -90,7 +120,7 @@
     <h2 class="reveal">Built with</h2>
     <p class="section-sub reveal">A modern, production-style stack — the same tools used by real product teams.</p>
     <ul class="stack-list reveal">
-      <li>Flutter &amp; Dart</li><li>Material 3</li><li>Firebase Authentication</li><li>Cloud Firestore</li><li>Google Sign-In</li><li>Android</li>
+      <li>Flutter &amp; Dart</li><li>Material 3</li><li>Firebase Authentication</li><li>Cloud Firestore</li><li>Push notifications</li><li>Google Sign-In</li><li>Android</li>
     </ul>
   </section>
 
@@ -99,25 +129,22 @@
       <span class="about-avatar">MA</span>
       <div>
         <h2>About the developer</h2>
-        <p><strong>Muhammad Ahmad Umer</strong> is a BSCS student at Islamia University of Bahawalpur who builds practical apps for student life. PocketCampus started as a simple idea — students juggle money and study in their heads, so why not keep both in one calm, well-designed place? — and grew into a complete app with secure accounts, live data and a polished interface.</p>
-        <!-- TODO: replace # with your GitHub / LinkedIn links -->
-        <p class="about-links"><a href="https://github.com/MuhammaDAhmadUmer/pocketcampus" data-link="github">GitHub</a> · <a href="#" data-link="linkedin">LinkedIn</a></p>
+        <p><strong>Muhammad Ahmad Umer</strong> is a BSCS student at Islamia University of Bahawalpur who builds practical apps for student life. PocketCampus started as a simple idea — students, especially in hostels, juggle money, group kharcha and study in their heads, so why not keep it all in one calm, well-designed place? — and grew into a complete app with secure accounts, shared group splitting, notifications and a polished interface.</p>
       </div>
     </div>
   </section>
 
   <section class="cta reveal">
-    <img src="assets/icon.png" alt="" width="72" height="72">
-    <h2>Your money and study, sorted.</h2>
-    <p>Download PocketCampus and take control of your student life today.</p>
-    <!-- TODO: replace # with your APK download link -->
-    <a class="btn btn-primary" href="https://github.com/MuhammaDAhmadUmer/pocketcampus/releases/download/v2.1.0/app-release.apk" data-link="apk">Download APK</a>
+    <img src="assets/img/icon.png" alt="" width="72" height="72">
+    <h2>Split the kharcha. Sort the rest.</h2>
+    <p>Download PocketCampus v3.0.0 and settle the hostel hisaab today.</p>
+    <a class="btn btn-primary" href="https://github.com/MuhammaDAhmadUmer/pocketcampus/releases/download/v3.0.0/app-release.apk">Download APK</a>
   </section>
 </main>
 <footer>
   <p>PocketCampus · Built by Muhammad Ahmad Umer</p>
   <p class="footer-sub">Money and study, sorted.</p>
 </footer>
-<script src="script.js"></script>
+<script src="assets/js/script.js"></script>
 </body>
 </html>

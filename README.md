@@ -1,24 +1,27 @@
 <p align="center">
-  <img src="docs/icon.png" alt="PocketCampus icon" width="120" />
+  <img src="website/assets/img/icon.png" alt="PocketCampus icon" width="120" />
 </p>
 
 <h1 align="center">PocketCampus</h1>
 
-<p align="center"><strong>Money and study, sorted.</strong></p>
+<p align="center"><strong>Split the kharcha in one tap. Money and study, sorted.</strong></p>
 
 <p align="center">
-  A student money and study planner built with Flutter and Firebase.<br/>
-  Track expenses in rupees, save toward goals, plan your study week and focus with a built-in Pomodoro timer.
+  A money and study planner built with Flutter and Firebase — made for hostel life.<br/>
+  One friend pays for the group, PocketCampus splits it instantly, everyone sees their share
+  on their own phone and gets notified. Plus expense tracking in rupees, savings goals and a study planner.
 </p>
 
 ## Screenshots
 
-| Dashboard | Money | Goals | Study | Insights |
+| Group Split | Notifications | Dashboard | Money | Study |
 |---|---|---|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Money](docs/screenshots/money.png) | ![Goals](docs/screenshots/goals.png) | ![Study](docs/screenshots/study.png) | ![Insights](docs/screenshots/analytics.png) |
+| ![Group Split](docs/screenshots/groups.png) | ![Notifications](docs/screenshots/notifications.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![Money](docs/screenshots/money.png) | ![Study](docs/screenshots/study.png) |
 
 ## Features
 
+- **Group Split** — built for hostel life: create a group for your room, roommates or family, invite members with a short code, and when one person pays for everyone, add the expense once and split it in a single tap. Every member sees their share on their own account — how much, for what, which day, who paid — then taps **I paid**, the payer confirms **Received**, and the who-owes-whom balance stays clear for the whole group
+- **Notifications (v3.0.0)** — pop-up alerts when a split is added or a share is paid, plus an in-app notifications list with unread markers, swipe-to-delete and a pop-ups on/off switch
 - **Expense tracking** — income and expenses in Rs., categories, search and filters; every transaction is editable
 - **Monthly budget** — set your own budget and watch progress on the dashboard
 - **Savings goals** — create goals, add money toward them and track progress bars
@@ -31,7 +34,9 @@
 
 ## Download
 
-The Android APK is available from the [Releases](../../releases) page of this repository.
+**[Download PocketCampus v3.0.0 (APK)](https://github.com/MuhammaDAhmadUmer/pocketcampus/releases/download/v3.0.0/app-release.apk)**
+
+Older versions are on the [Releases](../../releases) page of this repository.
 
 ## Tech stack
 
@@ -40,12 +45,13 @@ The Android APK is available from the [Releases](../../releases) page of this re
 | App | Flutter, Dart, Material 3 |
 | Authentication | Firebase Authentication (email/password + Google Sign-In) |
 | Database | Cloud Firestore with real-time snapshot streams |
-| Security | Firestore rules — each user can only access their own data |
-| Website | Static landing page in [`website/`](website/), deployed on Vercel |
+| Notifications | Firebase Cloud Messaging, sent from a small serverless function in [`website/api/`](website/api/) |
+| Security | Firestore rules — personal data is owner-only; group expenses are visible only to group members, and only the payer can confirm a share as received |
+| Website | Static landing page in [`website/`](website/) (`index.html` + `assets/css/`, `assets/js/`, `assets/img/`), deployed on Vercel |
 
 ## Architecture
 
-PocketCampus is a single Flutter codebase backed entirely by Firebase — there is no custom server to run. The app listens to Firestore snapshot streams for the signed-in user's profile, transactions, goals and study tasks, so the dashboard, analytics and lists update the moment data changes. All data lives under `users/{uid}` in Firestore, and the included [`firestore.rules`](firestore.rules) restrict every read and write to the account owner.
+PocketCampus is a single Flutter codebase backed entirely by Firebase — there is no custom server to run. The app listens to Firestore snapshot streams for the signed-in user's profile, transactions, goals, study tasks and notifications, so the dashboard, analytics and lists update the moment data changes. Personal data lives under `users/{uid}`; shared groups live under `groups/{groupId}` with expenses in a subcollection, and members join through a short invite code (`groupCodes/{code}`). Push notifications are sent through a small serverless endpoint hosted with the website. The included [`firestore.rules`](firestore.rules) restrict personal data to the account owner, group data to group members, share-status changes to the share owner, and settlement confirmation to the person who paid.
 
 ## Getting started
 
